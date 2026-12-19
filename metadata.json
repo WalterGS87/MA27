@@ -1,0 +1,6 @@
+{
+  "name": "Mundo Atómico 2.7",
+  "description": "Un ensayo visual y un archivo de los 23 números de Mundo Atómico, revista científica argentina publicada entre 1950 y 1955.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

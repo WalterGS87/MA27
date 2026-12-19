@@ -1,0 +1,41 @@
+{
+  "title": "Mundo Atómico 2.7",
+  "deck": "Un ensayo visual sobre las promesas de la ciencia en las páginas de la revista argentina Mundo Atómico.",
+  "question": "¿Qué aspecto tenía el futuro en los años cincuenta?",
+  "intro": "Una nube riega un cuadrado de tierra. Una máquina lee miles de tarjetas. Tres naves se acercan a la Luna. Entre 1950 y 1955, Mundo Atómico llevó estas escenas a sus lectores. Al recorrer las imágenes, aparece la distancia entre lo que prometía una ilustración y lo que se podía mostrar en una fotografía.",
+  "statement": "Este recorrido parte de un gesto de lectura. Abrir la revista y comparar lo que anuncia la tapa con lo que se ve unas páginas después. El orden sigue tres preguntas. ¿Qué promete la imagen? ¿Quién hace el trabajo? ¿Qué parte de la escena todavía pertenece a la imaginación?\n\nLa inteligencia artificial ayudó a transcribir los sumarios, asociar términos, proponer una secuencia y construir la web. La selección se puede contrastar con las páginas originales. Los textos de este ensayo ofrecen una interpretación actual de lo que la revista publicaba entonces.",
+  "author": "",
+  "journal": "",
+  "items": [
+    {
+      "id": "4-1",
+      "title": "Una nube a medida",
+      "text": "Un avión naranja arrastra una nube. Debajo, la lluvia dibuja un rectángulo de pasto verde en medio del suelo agrietado. En la tapa de 1951, hacer llover parece una cuestión de apuntar bien."
+    },
+    {
+      "id": "4-51",
+      "title": "Lo que queda fuera del verde",
+      "text": "Al abrir el artículo de Walter Georgii reaparecen el celeste y el amarillo de la tapa. Esta vez hay un cráneo sobre la tierra seca. En el título aparece una palabra que la tapa deja afuera. Hacer llover sigue siendo un «problema»."
+    },
+    {
+      "id": "5-22",
+      "title": "Las manos del cálculo",
+      "text": "En el margen inferior de «Cybernética», de Emilio Machado, hay operadores frente a una pared de tableros. Uno está sentado y señala un panel. Otro, de pie, ajusta los controles. Para imaginar una computadora en 1951 también había que imaginar la gente que la ponía en marcha."
+    },
+    {
+      "id": "21-60",
+      "title": "Nueve mil tarjetas por hora",
+      "text": "Cuatro años después, el calculador Gamma posa solo. Su cable se curva por el borde de la página. La nota describe su trabajo en conexión con una tabuladora. ¿Quiénes preparaban y perforaban todas esas tarjetas?"
+    },
+    {
+      "id": "11-89",
+      "title": "La Luna en 1977",
+      "text": "En 1953, una nota de Teófilo M. Tabanera le puso fecha a una escena imaginada. El epígrafe atribuye a Wernher von Braun la visión de tres naves que se acercan a la Luna con cincuenta personas a bordo de cada una."
+    },
+    {
+      "id": "11-91",
+      "title": "De vuelta en la Tierra",
+      "text": "Dos páginas después, una serie de fotografías rodea la mesa de control. Hay tubos, chorros de luz y personas trabajando. El viaje tiene fecha en el dibujo. En el laboratorio todavía hay que preguntarse qué energía podría impulsarlo."
+    }
+  ]
+}
